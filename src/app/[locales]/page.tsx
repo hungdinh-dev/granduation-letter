@@ -1,4 +1,3 @@
-import { Globe } from "@/components/ui/globe"
 import { Meteors } from "@/components/ui/meteors"
 
 export default function Home() {

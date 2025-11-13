@@ -1,0 +1,92 @@
+{
+  "home": "Home",
+  "welcome": "Hello there",
+  "features": {
+    "title": "About website",
+    "easy_to_use": {
+      "name": "Easy to Use",
+      "description": "With a user-friendly interface, it's easy to navigate and enhances user experience."
+    },
+    "popular_tech": {
+      "name": "Modern Technology",
+      "description": "Built with popular technologies, ensuring scalability and maintainability."
+    },
+    "integrations": {
+      "name": "Powerful Integrations",
+      "description": "Supports over 100 integrations and growing."
+    },
+    "smart_management": {
+      "name": "Smart Management",
+      "description": "Track progress, organize tasks, and filter data effectively."
+    },
+    "learn_more": "Learn more"
+  },
+  "hero": {
+    "eng_title": "Smart Language Translation with AI",
+    "vi_title": "Ứng dụng dịch ngôn ngữ thông minh với AI",
+    "jp_title": "AIによるスマートな言語翻訳",
+    "cn_title": "人工智能语言翻译",
+    "title": "Smart Language Translation with AI",
+    "description": "Break language barriers. Communicate clearly, quickly, and naturally with the power of AI.",
+    "cta_chat": "Jump on a chat",
+    "cta_signup": "Sign up now"
+  },
+  "animate_beam": {
+    "title": "Main Tech Stack"
+  },
+  "header": {
+    "home": "Home",
+    "translate": "Translate",
+    "about_us": "About",
+    "dictionary": "Dictionary"
+  },
+  "login": "Login",
+  "signout": "Sign Out",
+  "chat_session": {
+    "title": "Chat Session",
+    "new_session": "New Session",
+    "action": "Action",
+    "rename": "Rename",
+    "delete": "Delete",
+    "delete_dialog": {
+      "toast_success": "Session deleted successfully!",
+      "toast_error": "Failed to delete session.",
+      "toast_error_unexpect": "An unexpected error occurred.",
+      "dialog_title": "Are you absolutely sure?",
+      "dialog_desc": "This action cannot be undone. This will permanently delete the chat session and all its messages.",
+      "dialog_btn_cancel": "Cancel",
+      "dialog_btn_delete": "Delete",
+      "dialog_btn_deleting": "Deleting..."
+    },
+    "create_dialog": {
+      "toast_success": "Create new session success!",
+      "toast_error_title": "Title is required",
+      "toast_error_exits": "A session with this title already exists. Please choose another title.",
+      "toast_error_unexpect": "Failed to create session. Please try again.",
+      "dialog_title": "Create new session",
+      "dialog_input_title": "Input Title",
+      "dialog_btn_cancel": "Cancel",
+      "dialog_btn_add": "Add"
+    },
+    "update_dialog": {
+      "toast_success": "Session updated successfully!",
+      "toast_error_exits": "A session with this title already exists. Please choose another title.",
+      "toast_error_unexpect": "Failed to update session. Please try again.",
+      "dialog_title": "Update title",
+      "dialog_input_title": "Input Title",
+      "dialog_btn_cancel": "Cancel",
+      "dialog_btn_update": "Update"
+    }
+  },
+  "translate": {
+    "rule": "Please input content to translate!",
+    "placeholder": "Enter text to translate...",
+    "choose_target_language": "Please choose language to translate",
+    "eng": "English",
+    "vi": "Vietnamese",
+    "jp": "Japanese",
+    "cn": "Chinese",
+    "btn_translating": "Translating...",
+    "btn_send": "Send"
+  }
+}
